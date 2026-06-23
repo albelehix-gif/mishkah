@@ -1,0 +1,1 @@
+-- Combined initial schema + RLS/trigger fixes for zen-cart-control. See /tmp/all_migrations.sql for source.
